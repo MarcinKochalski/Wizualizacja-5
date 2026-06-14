@@ -1,0 +1,64 @@
+{
+  "camera": {
+    "position": [0.0, 1.0, 5.0],
+    "yaw": -90.0,
+    "pitch": -10.0
+  },
+  "projection": {
+    "mode": "perspective",
+    "fov": 45.0,
+    "near": 0.1,
+    "far": 100.0,
+    "ortho_size": 6.0
+  },
+  "objects": [
+    {
+      "type": "kula",
+      "color": [1.0, 0.0, 0.0, 1.0],
+      "position": [-2.5, 0.0, 0.0],
+      "rotation_angle": 0.0,
+      "rotation_axis": [0.0, 1.0, 0.0],
+      "flag_if_rotate": false,
+      "r": 0.8
+    },
+    {
+      "type": "kula",
+      "color": [0.0, 1.0, 0.0, 1.0],
+      "position": [0.0, 0.0, 0.0],
+      "rotation_angle": 0.0,
+      "rotation_axis": [0.0, 1.0, 0.0],
+      "flag_if_rotate": false,
+      "r": 0.8
+    },
+    {
+      "type": "kula",
+      "color": [0.0, 0.0, 1.0, 1.0],
+      "position": [2.5, 0.0, 0.0],
+      "rotation_angle": 0.0,
+      "rotation_axis": [0.0, 1.0, 0.0],
+      "flag_if_rotate": false,
+      "r": 0.8
+    },
+    {
+      "type": "prostopadloscian",
+      "color": [1.0, 1.0, 0.0, 1.0],
+      "position": [0.0, 2.0, 0.0],
+      "rotation_angle": 0.0,
+      "rotation_axis": [1.0, 1.0, 0.0],
+      "flag_if_rotate": false,
+      "a": 1.2,
+      "b": 1.2,
+      "c": 1.2
+    },
+    {
+      "type": "cylinder",
+      "color": [1.0, 0.0, 1.0, 1.0],
+      "position": [0.0, -1.0, -10.0],
+      "rotation_angle": 0.0,
+      "rotation_axis": [0.0, 1.0, 0.0],
+      "flag_if_rotate": false,
+      "r": 0.7,
+      "h": 1.8
+    }
+  ]
+}
